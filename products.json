@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "T-Shirt",
+    "price": 25,
+    "image": "https://via.placeholder.com/200x200?text=T-Shirt"
+  },
+  {
+    "id": 2,
+    "name": "Jeans",
+    "price": 40,
+    "image": "https://via.placeholder.com/200x200?text=Jeans"
+  },
+  {
+    "id": 3,
+    "name": "Jacket",
+    "price": 75,
+    "image": "https://via.placeholder.com/200x200?text=Jacket"
+  },
+  {
+    "id": 4,
+    "name": "Sneakers",
+    "price": 60,
+    "image": "https://via.placeholder.com/200x200?text=Sneakers"
+  },
+  {
+    "id": 5,
+    "name": "Việt",
+    "price": 40,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLL9Wnqc3qpkoiBoQ8lgA83opSw-KCeV8yEg&s"
+  }
+]

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    header nav {
+      background: #343a40;
+      padding: 1rem;
+      color: #fff;
+    }
+    header nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    header nav a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      background: #343a40;
+      color: #fff;
+      padding: 2rem 0;
+    }
+    footer a {
+      color: #ddd;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav class="d-flex justify-content-between align-items-center container">
+      <div class="logo">
+        <a href="index.html" class="fw-bold">My Store</a>
+      </div>
+      <ul class="nav list-unstyled d-flex mb-0">
+        <li class="mx-2"><a href="index.html">Home</a></li>
+        <li class="mx-2"><a href="about.html">About</a></li>
+        <li class="mx-2"><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="user-cart d-flex align-items-center">
+        <div class="user-info me-3">
+          <span id="username-display">Guest</span>
+          <button id="logout-button" class="btn btn-sm btn-outline-light ms-2" style="display: none;">Logout</button>
+        </div>
+        <div class="cart-icon position-relative">
+          <img src="cart-icon.png" alt="Cart" style="width:30px;">
+          <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main class="container my-5">
+  <section class="about-section">
+    <h1 class="mb-4 text-center">Về My Store</h1>
+    
+    <p><strong>My Store</strong> là cửa hàng thời trang chuyên cung cấp quần áo chất lượng cao, 
+    mang đến cho bạn những sản phẩm hợp xu hướng với giá cả phải chăng. 
+    Chúng tôi tin rằng thời trang không chỉ là trang phục mà còn là cách thể hiện phong cách, cá tính và sự tự tin của mỗi người.</p>
+
+    <h2 class="mt-4">🌟 Câu chuyện thương hiệu</h2>
+    <p>Bắt đầu từ niềm đam mê thời trang, My Store được thành lập vào năm <strong>[Năm thành lập]</strong> 
+    với mục tiêu mang đến cho khách hàng những sản phẩm quần áo đẹp, chất lượng và phù hợp với nhiều đối tượng. 
+    Từ một cửa hàng nhỏ, hiện nay My Store đã phát triển thành địa chỉ mua sắm tin cậy của hàng ngàn khách hàng trên toàn quốc.</p>
+
+    <h2 class="mt-4">🎯 Sứ mệnh & Tầm nhìn</h2>
+    <ul>
+      <li><strong>Sứ mệnh:</strong> Cung cấp những sản phẩm thời trang chất lượng, giúp khách hàng tự tin thể hiện phong cách riêng.</li>
+      <li><strong>Tầm nhìn:</strong> Trở thành một trong những thương hiệu thời trang uy tín hàng đầu Việt Nam, 
+      được yêu thích bởi sự đa dạng, chất lượng và dịch vụ tận tâm.</li>
+    </ul>
+
+    <h2 class="mt-4">💎 Giá trị cốt lõi</h2>
+    <ul>
+      <li><strong>Chất lượng:</strong> Luôn đặt chất lượng sản phẩm lên hàng đầu với chất liệu tốt và đường may tỉ mỉ.</li>
+      <li><strong>Thời trang:</strong> Luôn cập nhật xu hướng mới, mang đến phong cách trẻ trung và hiện đại.</li>
+      <li><strong>Dịch vụ:</strong> Khách hàng là trung tâm – chúng tôi cam kết hỗ trợ nhanh chóng, tận tình.</li>
+      <li><strong>Uy tín:</strong> Minh bạch về giá cả, rõ ràng về chính sách mua bán và bảo hành.</li>
+    </ul>
+
+    <h2 class="mt-4">💌 Cam kết với khách hàng</h2>
+    <p>Khi mua sắm tại My Store, bạn sẽ nhận được:</p>
+    <ul>
+      <li>Sản phẩm đúng mô tả, hình ảnh thực tế.</li>
+      <li>Chính sách đổi trả dễ dàng, nhanh chóng.</li>
+      <li>Giao hàng toàn quốc với nhiều hình thức thanh toán linh hoạt.</li>
+      <li>Đội ngũ chăm sóc khách hàng nhiệt tình, sẵn sàng hỗ trợ 24/7.</li>
+    </ul>
+
+    <h2 class="mt-4">🤝 Đội ngũ & Khách hàng</h2>
+    <p>Đội ngũ My Store gồm những con người trẻ trung, năng động, 
+    luôn hết mình trong việc chọn lọc và mang đến cho bạn những sản phẩm thời trang tốt nhất. 
+    Chúng tôi tự hào khi có một cộng đồng khách hàng thân thiết, luôn đồng hành và ủng hộ trong suốt thời gian qua.</p>
+
+    <h2 class="mt-4">✨ Lời kết</h2>
+    <p>Cảm ơn bạn đã tin tưởng và lựa chọn My Store. 
+    Chúng tôi hy vọng rằng mỗi sản phẩm mà bạn nhận được từ cửa hàng sẽ không chỉ là quần áo, 
+    mà còn là niềm vui, sự tự tin và phong cách riêng của bạn.</p>
+  </section>
+</main>
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <!-- About -->
+        <div class="col-md-4 mb-3">
+          <h5>My Store</h5>
+          <p>Your trusted store for the best products at the best prices.</p>
+        </div>
+        <!-- Quick Links -->
+        <div class="col-md-4 mb-3">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html"><i class="fa fa-home me-2"></i>Home</a></li>
+            <li><a href="about.html"><i class="fa fa-info-circle me-2"></i>About</a></li>
+            <li><a href="contact.html"><i class="fa fa-envelope me-2"></i>Contact</a></li>
+          </ul>
+        </div>
+        <!-- Contact -->
+        <div class="col-md-4 mb-3">
+          <h5>Contact Us</h5>
+          <p><i class="fa fa-map-marker-alt me-2"></i>123 Main Street, City</p>
+          <p><i class="fa fa-phone me-2"></i>+84 123 456 789</p>
+          <p><i class="fa fa-envelope me-2"></i>support@mystore.com</p>
+          <div>
+            <a href="#" class="me-2"><i class="fab fa-facebook fa-lg"></i></a>
+            <a href="#" class="me-2"><i class="fab fa-instagram fa-lg"></i></a>
+            <a href="#"><i class="fab fa-twitter fa-lg"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="border-light">
+      <div class="text-center">
+        <p class="mb-0">&copy; 2023 My Store. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

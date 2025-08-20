@@ -1,0 +1,690 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+/* 
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1em 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+} */
+
+
+/* Đặt font chung */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #4facfe, #00f2fe); /* xanh chuyển màu */
+    color: #fff;
+    padding: 15px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Tiêu đề */
+header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+/* Navigation */
+header nav {
+    margin-top: 10px;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+header nav ul li {
+    position: relative;
+}
+
+header nav ul li a,
+header nav ul li span.nav-link,
+header nav ul li span {
+    display: block;
+    padding: 8px 15px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.95rem;
+    border-radius: 20px;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Hover link */
+header nav ul li a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+/* Cart highlight */
+#show-cart {
+    font-weight: bold;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+}
+
+/* User Display */
+#user-display {
+    font-style: italic;
+}
+
+/* Admin Panel */
+#admin-panel-link a {
+    background: rgba(0,0,0,0.15);
+    border-radius: 20px;
+}
+
+/* Responsive cho mobile */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.4rem;
+    }
+    header nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #333;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.auth-form, #add-product-form, #edit-product-form {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+}
+
+.auth-form label, #add-product-form label, #edit-product-form label, #contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.auth-form input, #add-product-form input, #edit-product-form input, #contact-form input, #contact-form textarea {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.auth-form button, #add-product-form button, #edit-product-form button, #checkout-button, #print-invoice-button, #back-to-products-button, .tab-button, #contact-form button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+.auth-form button:hover, #add-product-form button:hover, #edit-product-form button:hover, #checkout-button:hover, #print-invoice-button:hover, #back-to-products-button:hover, .tab-button:hover, #contact-form button:hover {
+    background-color: #0056b3;
+}
+
+.message {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    background-color: #e9ecef;
+    color: #333;
+}
+
+.hidden {
+    display: none;
+}
+
+#product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product-item {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+}
+
+.product-item img {
+    max-width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.product-item h3 {
+    margin: 10px 0;
+    font-size: 1.2em;
+}
+
+.product-item p {
+    font-size: 1.1em;
+    color: #007bff;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.product-item button {
+    background-color: #28a745;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.product-item button:hover {
+    background-color: #218838;
+}
+
+#cart-items .cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding: 10px 0;
+}
+
+#cart-items .cart-item:last-child {
+    border-bottom: none;
+}
+
+.cart-item-info {
+    flex-grow: 1;
+}
+
+.cart-item-info h4 {
+    margin: 0 0 5px 0;
+}
+
+.cart-item-info p {
+    margin: 0;
+    color: #555;
+}
+
+.cart-item-actions {
+    display: flex;
+    align-items: center;
+}
+
+.cart-item-actions button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.cart-item-actions button.increase, .cart-item-actions button.decrease {
+    background-color: #6c757d;
+}
+
+.cart-item-actions button:hover {
+    background-color: #c82333;
+}
+
+.cart-item-actions button.increase:hover, .cart-item-actions button.decrease:hover {
+    background-color: #5a6268;
+}
+
+.cart-item-actions span {
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+#invoice-details {
+    border: 1px solid #eee;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+#invoice-items-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
+#invoice-items-list li {
+    padding: 5px 0;
+    border-bottom: 1px dotted #eee;
+}
+
+#invoice-items-list li:last-child {
+    border-bottom: none;
+}
+
+.admin-tabs {
+    display: flex;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.admin-tabs .tab-button {
+    background-color: #f0f0f0;
+    color: #333;
+    border: 1px solid #ddd;
+    border-bottom: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    margin-right: 5px;
+}
+
+.admin-tabs .tab-button.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+.admin-tab-content {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 0 0 8px 8px;
+    background-color: #f9f9f9;
+}
+
+#admin-product-list, #admin-user-list, #admin-order-list {
+    margin-top: 20px;
+}
+
+.admin-product-item, .admin-user-item, .admin-order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid #eee;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+.admin-product-item button, .admin-user-item button {
+    margin-left: 10px;
+    padding: 5px 10px;
+    font-size: 0.9em;
+}
+
+.admin-product-item button.edit {
+    background-color: #ffc107;
+    color: #333;
+}
+
+.admin-product-item button.edit:hover {
+    background-color: #e0a800;
+}
+
+.admin-product-item button.delete, .admin-user-item button.delete {
+    background-color: #dc3545;
+}
+
+.admin-product-item button.delete:hover, .admin-user-item button.delete:hover {
+    background-color: #c82333;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    background-color: #333;
+    color: #fff;
+    border-top: 1px solid #eee;
+}
+
+/* Contact Page Specific Styles */
+#contact-form-section {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#contact-form .form-group {
+    margin-bottom: 15px;
+}
+
+#contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#contact-form input[type="text"],
+#contact-form input[type="email"],
+#contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box; /* Ensures padding doesn't increase width */
+}
+
+#contact-form textarea {
+    resize: vertical; /* Allow vertical resizing */
+}
+
+#contact-form button[type="submit"] {
+    width: auto;
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#contact-form button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+
+/* Icon Chatbot cố định góc phải dưới */
+#chatbot-icon-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+#open-chatbot-btn {
+    background: #007bff;
+    border: none;
+    border-radius: 50%;
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    transition: transform 0.2s;
+}
+#open-chatbot-btn:hover {
+    transform: scale(1.1);
+}
+#open-chatbot-btn img {
+    width: 28px;
+    height: 28px;
+    filter: brightness(0) invert(1);
+}
+
+/* Modal Chatbot nổi ngay trên icon */
+#chatbot-modal {
+    position: fixed;
+    bottom: 90px;  /* cách icon 70px */
+    right: 20px;
+    width: 350px;
+    height: 450px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    display: flex;
+    flex-direction: column;
+    opacity: 0;
+    transform: translateY(20px);
+    pointer-events: none;
+    transition: all 0.3s ease-in-out;
+    z-index: 2000;
+}
+
+/* Khi bật modal */
+#chatbot-modal.show {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* Nội dung bên trong */
+#chatbot-modal .modal-content {
+    flex: 1;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+/* Nút đóng */
+#close-chatbot-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Chat Window */
+#chat-window {
+    flex: 1;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    padding: 10px;
+    overflow-y: auto;
+    background: #fafafa;
+    display: flex;
+    flex-direction: column;
+}
+
+#chat-messages {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-message {
+    margin: 6px 0;
+    padding: 8px 12px;
+    border-radius: 15px;
+    max-width: 80%;
+    word-wrap: break-word;
+    font-size: 14px;
+}
+
+.chat-message.user {
+    background: #007bff;
+    color: #fff;
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+}
+
+.chat-message.bot {
+    background: #e9ecef;
+    color: #333;
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+}
+
+/* Input + Send */
+.chat-input-container {
+    display: flex;
+    margin-top: 10px;
+}
+
+#chat-input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+#send-chat-button {
+    margin-left: 8px;
+    padding: 10px 15px;
+    background: #28a745;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+#send-chat-button:hover {
+    background: #218838;
+}
+
+
+/* Footer */
+.footer {
+    background: #222;
+    color: #ddd;
+    padding: 40px 20px 20px;
+    font-size: 14px;
+  }
+
+  .container-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start; /* căn trái */
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  .footer-col {
+    flex: 1 1 220px;
+    text-align: left; /* căn trái */
+  }
+
+  .footer-col h4 {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 15px;
+    font-weight: bold;
+  }
+
+  .footer-col h4 i {
+    margin-right: 6px;
+    color: #00f2fe;
+  }
+
+  .footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .footer-col ul li {
+    margin-bottom: 10px;
+  }
+
+  .footer-col ul li a {
+    color: #ddd;
+    text-decoration: none;
+    transition: color 0.3s;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .footer-col ul li a i {
+    margin-right: 6px;
+    color: #00f2fe;
+  }
+
+  .footer-col ul li a:hover {
+    color: #00f2fe;
+  }
+
+  .social-links a {
+    display: inline-block;
+    margin-right: 12px;
+    font-size: 20px;
+    color: #ddd;
+    transition: color 0.3s, transform 0.2s;
+  }
+
+  .social-links a:hover {
+    color: #00f2fe;
+    transform: scale(1.1);
+  }
+
+  .footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 15px;
+    font-size: 13px;
+    color: #aaa;
+  }
+
+  @media (max-width: 768px) {
+    .container-footer {
+      flex-direction: column;
+      text-align: left;
+      gap: 25px;
+    }
+  }
